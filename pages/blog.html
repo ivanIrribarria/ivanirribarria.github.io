@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blog — Iván Irribarría</title>
+  <meta name="description" content="Artículos sobre QA automation, SDET engineering y AI aplicada al testing." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300&family=Syne:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <style>
+    .blog-hero {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 80px 32px 48px;
+      border-bottom: 0.5px solid var(--border);
+    }
+    .blog-tag {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--green);
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .blog-tag::before { content: ''; width: 24px; height: 1px; background: var(--green); }
+    .blog-heading {
+      font-size: clamp(32px, 5vw, 52px);
+      font-weight: 800;
+      color: #f0ede6;
+      letter-spacing: -0.025em;
+      margin-bottom: 16px;
+      line-height: 1;
+    }
+    .blog-sub {
+      font-size: 14px;
+      color: var(--text2);
+      max-width: 480px;
+      line-height: 1.75;
+    }
+
+    .blog-topics {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 48px 32px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      border-bottom: 0.5px solid var(--border);
+    }
+    .topic-chip {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      padding: 6px 14px;
+      border: 0.5px solid var(--border2);
+      border-radius: 3px;
+      color: var(--text3);
+      letter-spacing: 0.08em;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .topic-chip:hover, .topic-chip.active {
+      color: var(--green);
+      border-color: rgba(0,200,150,0.4);
+      background: var(--green-dim);
+    }
+
+    .posts-grid {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 48px 32px 80px;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 16px;
+    }
+
+    /* Coming soon state */
+    .coming-soon {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 80px 32px;
+      text-align: center;
+    }
+    .coming-soon-icon { font-size: 48px; margin-bottom: 24px; display: block; }
+    .coming-soon h2 {
+      font-size: 24px;
+      font-weight: 700;
+      color: #f0ede6;
+      margin-bottom: 12px;
+      letter-spacing: -0.02em;
+    }
+    .coming-soon p {
+      font-size: 14px;
+      color: var(--text2);
+      line-height: 1.75;
+      max-width: 420px;
+      margin: 0 auto 32px;
+    }
+
+    .post-card {
+      border: 0.5px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      background: var(--bg2);
+      transition: all 0.2s;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      cursor: pointer;
+    }
+    .post-card:hover { border-color: var(--border2); background: var(--bg3); transform: translateY(-2px); }
+
+    .post-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .post-topic {
+      font-family: var(--font-mono);
+      font-size: 9px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      padding: 3px 8px;
+      border-radius: 2px;
+      color: var(--green);
+      background: var(--green-dim);
+    }
+    .post-date {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      color: var(--text3);
+    }
+    .post-title {
+      font-size: 16px;
+      font-weight: 700;
+      color: #f0ede6;
+      line-height: 1.35;
+      letter-spacing: -0.01em;
+    }
+    .post-excerpt {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--text2);
+      line-height: 1.65;
+      font-weight: 300;
+    }
+    .post-footer {
+      margin-top: auto;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--green);
+      opacity: 0.7;
+    }
+    .post-footer:hover { opacity: 1; }
+
+    /* Notify form */
+    .notify-form {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    .notify-form input {
+      background: var(--bg2);
+      border: 0.5px solid var(--border2);
+      border-radius: var(--radius);
+      padding: 10px 16px;
+      color: var(--text);
+      font-size: 13px;
+      outline: none;
+      min-width: 240px;
+      transition: border-color 0.15s;
+      font-family: var(--font-mono);
+    }
+    .notify-form input:focus { border-color: rgba(0,200,150,0.5); }
+    .notify-form input::placeholder { color: var(--text3); }
+  </style>
+</head>
+<body>
+
+  <header class="nav" id="nav">
+    <div class="nav-logo">{ ivan.irribarria }</div>
+    <nav class="nav-links-wrapper">
+      <ul class="nav-links">
+        <li><a href="../index.html#projects">Proyectos</a></li>
+        <li><a href="../index.html#ai">AI & Agents</a></li>
+        <li><a href="../index.html#experience">Experiencia</a></li>
+        <li><a href="../index.html#certifications">Certs</a></li>
+        <li><a href="blog.html" style="color: var(--text);">Blog</a></li>
+        <li><a href="../index.html#contact">Contacto</a></li>
+      </ul>
+    </nav>
+    <div class="nav-status">
+      <span class="status-dot"></span>
+      próximos artículos en camino
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Abrir menú">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <div class="blog-hero">
+    <div class="blog-tag">Blog técnico</div>
+    <h1 class="blog-heading">Testing, IA<br>& lo que aprendo.</h1>
+    <p class="blog-sub">
+      Artículos sobre QA automation, arquitecturas de testing, agentes de IA y experimentos reales con modelos de lenguaje aplicados a la ingeniería de calidad.
+    </p>
+  </div>
+
+  <div class="blog-topics">
+    <span class="topic-chip active">Todos</span>
+    <span class="topic-chip">QA Automation</span>
+    <span class="topic-chip">AI & Agents</span>
+    <span class="topic-chip">MCP</span>
+    <span class="topic-chip">Selenium / Appium</span>
+    <span class="topic-chip">WebdriverIO</span>
+    <span class="topic-chip">CI/CD</span>
+    <span class="topic-chip">LLMs</span>
+    <span class="topic-chip">Testing tips</span>
+  </div>
+
+  <!-- COMING SOON STATE -->
+  <!-- Cuando tengas artículos, elimina este bloque y descomenta .posts-grid abajo -->
+  <div class="coming-soon">
+    <span class="coming-soon-icon">✍️</span>
+    <h2>Los artículos están en camino</h2>
+    <p>
+      Estoy preparando contenido sobre frameworks de automatización, agentes de IA aplicados al testing y lo que aprendo integrando MCP en workflows de QA.
+      Déjame tu email y te aviso cuando publique.
+    </p>
+    <form class="notify-form" id="notify-form">
+      <input type="email" placeholder="tu@email.com" required />
+      <button type="submit" class="btn btn-primary">Avisarme</button>
+    </form>
+  </div>
+
+  <!--
+  POSTS GRID — Descomenta y añade tus artículos aquí cuando los tengas:
+
+  <div class="posts-grid">
+    <article class="post-card" onclick="window.location='post-template.html'">
+      <div class="post-meta">
+        <span class="post-topic">AI & Agents</span>
+        <span class="post-date">Jun 2025</span>
+      </div>
+      <div class="post-title">Cómo construí un agente MCP para ejecutar suites de tests automáticamente</div>
+      <div class="post-excerpt">
+        Explorando el Model Context Protocol de Anthropic para crear un servidor MCP que orquesta
+        ejecuciones de Playwright desde un agente de Claude...
+      </div>
+      <div class="post-footer">
+        Leer artículo →
+      </div>
+    </article>
+  </div>
+  -->
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">{ ivan.irribarria }</div>
+      <div class="footer-copy">
+        <span>Madrid, Spain</span>
+        <span class="sep">·</span>
+        <span id="footer-year"></span>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/YOUR_GITHUB_USERNAME" target="_blank" rel="noopener">GitHub</a>
+        <a href="../index.html">Portfolio</a>
+        <a href="../index.html#contact">Contacto</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+  <script>
+    // Notify form (conectar con Formspree o EmailJS)
+    const nf = document.getElementById('notify-form');
+    if (nf) {
+      nf.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const btn = nf.querySelector('button');
+        btn.textContent = '✓ Anotado';
+        btn.style.background = '#00dea8';
+        btn.disabled = true;
+        // Conectar con tu servicio de email aquí
+      });
+    }
+    // Topic chips
+    document.querySelectorAll('.topic-chip').forEach(chip => {
+      chip.addEventListener('click', () => {
+        document.querySelectorAll('.topic-chip').forEach(c => c.classList.remove('active'));
+        chip.classList.add('active');
+      });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Iván Irribarría — SDET & AI Engineer</title>
+  <meta name="description" content="Senior SDET con 7+ años de experiencia en automatización, frameworks QA y desarrollo de agentes IA." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300&family=Syne:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="nav" id="nav">
+    <div class="nav-logo">{ ivan.irribarria }</div>
+    <nav class="nav-links-wrapper">
+      <ul class="nav-links">
+        <li><a href="#projects">Proyectos</a></li>
+        <li><a href="#ai">AI & Agents</a></li>
+        <li><a href="#experience">Experiencia</a></li>
+        <li><a href="#certifications">Certs</a></li>
+        <li><a href="pages/blog.html">Blog</a></li>
+        <li><a href="#contact">Contacto</a></li>
+      </ul>
+    </nav>
+    <div class="nav-status">
+      <span class="status-dot"></span>
+      disponible para colaborar
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Abrir menú">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="grid-bg"></div>
+    <div class="accent-line"></div>
+    <div class="hero-inner">
+      <div class="hero-left">
+        <div class="hero-tag">Senior Software Development Engineer in Test</div>
+        <h1 class="hero-name">Iván Irribarría</h1>
+        <div class="hero-title">SDET & AI</div>
+        <p class="hero-desc">
+          7+ años construyendo frameworks de automatización escalables para banca y empresa.
+          Integrando inteligencia artificial para diseñar agentes, subagentes y pipelines que elevan la calidad del software.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">Ver proyectos</a>
+          <a href="mailto:ivan.irribarria@gmail.com" class="btn btn-outline">Contactar</a>
+        </div>
+      </div>
+      <div class="hero-right">
+        <div class="stats-grid">
+          <div class="stat-cell">
+            <div class="stat-num">7<span>+</span></div>
+            <div class="stat-label">Años de experiencia</div>
+          </div>
+          <div class="stat-cell">
+            <div class="stat-num" id="repo-count">—</div>
+            <div class="stat-label">Repos en GitHub</div>
+          </div>
+          <div class="stat-cell">
+            <div class="stat-num">4<span>+</span></div>
+            <div class="stat-label">Empresas / proyectos</div>
+          </div>
+          <div class="stat-cell">
+            <div class="stat-num">∞</div>
+            <div class="stat-label">Agentes en progreso</div>
+          </div>
+        </div>
+        <div class="tech-tags">
+          <span class="tech-tag highlight">Appium</span>
+          <span class="tech-tag highlight">Selenium</span>
+          <span class="tech-tag highlight">WebdriverIO</span>
+          <span class="tech-tag highlight">Claude API</span>
+          <span class="tech-tag">JavaScript</span>
+          <span class="tech-tag">TypeScript</span>
+          <span class="tech-tag">Java</span>
+          <span class="tech-tag">MCP</span>
+          <span class="tech-tag">Sauce Labs</span>
+          <span class="tech-tag">Jenkins</span>
+          <span class="tech-tag">GitHub Actions</span>
+          <span class="tech-tag">REST Assured</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PILLARS -->
+  <section class="pillars">
+    <a href="#projects" class="pillar-card">
+      <div class="pillar-icon blue">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 3H5a2 2 0 0 0-2 2v4m6-6h10a2 2 0 0 1 2 2v4M9 3v18m0 0h10a2 2 0 0 0 2-2V9M9 21H5a2 2 0 0 1-2-2V9m0 0h18"/></svg>
+      </div>
+      <div class="pillar-title">QA Automation</div>
+      <div class="pillar-desc">Frameworks E2E, mobile, API testing y arquitecturas de automatización escalables.</div>
+      <div class="pillar-count" id="qa-count">Cargando repos…</div>
+    </a>
+    <a href="#ai" class="pillar-card">
+      <div class="pillar-icon green">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20z"/><path d="M12 6v6l4 2"/></svg>
+      </div>
+      <div class="pillar-title">AI & Agentes</div>
+      <div class="pillar-desc">Agentes autónomos, subagentes MCP y modelos aplicados al testing y la ingeniería.</div>
+      <div class="pillar-count">En evolución activa</div>
+    </a>
+    <a href="pages/blog.html" class="pillar-card">
+      <div class="pillar-icon amber">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+      </div>
+      <div class="pillar-title">Blog técnico</div>
+      <div class="pillar-desc">Artículos sobre testing moderno, IA aplicada al QA y experimentos con modelos.</div>
+      <div class="pillar-count">Próximamente</div>
+    </a>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section" id="projects">
+    <div class="section-header-row">
+      <div class="section-label">// proyectos github</div>
+      <a href="https://github.com/YOUR_GITHUB_USERNAME" target="_blank" rel="noopener" class="gh-link">
+        Ver todos en GitHub
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+      </a>
+    </div>
+
+    <div class="filter-bar">
+      <button class="filter-btn active" data-filter="all">Todos</button>
+      <button class="filter-btn" data-filter="qa">QA / Testing</button>
+      <button class="filter-btn" data-filter="ai">AI / Agents</button>
+      <button class="filter-btn" data-filter="tools">Tools</button>
+    </div>
+
+    <div class="projects-grid" id="projects-grid">
+      <div class="loading-state">
+        <div class="loading-spinner"></div>
+        <span>Cargando repos de GitHub…</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- AI SECTION -->
+  <section class="section" id="ai">
+    <div class="section-header-row">
+      <div class="section-label">// ai & agentes</div>
+      <span class="badge-live">En evolución activa</span>
+    </div>
+
+    <div class="ai-layout">
+      <div class="ai-main">
+        <p class="ai-intro">
+          Más allá del testing tradicional — explorando cómo la inteligencia artificial puede transformar la ingeniería de calidad:
+          desde agentes autónomos que ejecutan y analizan tests, hasta pipelines multi-agente que razonan sobre fallos complejos.
+        </p>
+        <div class="ai-chips">
+          <div class="ai-chip">
+            <div class="ai-chip-icon">🤖</div>
+            <div class="ai-chip-name">Agentes autónomos</div>
+            <div class="ai-chip-sub">Claude API · LangChain · CrewAI</div>
+          </div>
+          <div class="ai-chip">
+            <div class="ai-chip-icon">🔌</div>
+            <div class="ai-chip-name">Model Context Protocol</div>
+            <div class="ai-chip-sub">Servidores MCP propios para QA workflows</div>
+          </div>
+          <div class="ai-chip">
+            <div class="ai-chip-icon">🧠</div>
+            <div class="ai-chip-name">Fine-tuning & RAG</div>
+            <div class="ai-chip-sub">Modelos especializados en QA y testing</div>
+          </div>
+          <div class="ai-chip">
+            <div class="ai-chip-icon">⚡</div>
+            <div class="ai-chip-name">Subagentes & pipelines</div>
+            <div class="ai-chip-sub">Orquestación multi-agente para testing</div>
+          </div>
+          <div class="ai-chip">
+            <div class="ai-chip-icon">📊</div>
+            <div class="ai-chip-name">AI-driven reporting</div>
+            <div class="ai-chip-sub">Análisis automático de fallos y tendencias</div>
+          </div>
+          <div class="ai-chip">
+            <div class="ai-chip-icon">🔍</div>
+            <div class="ai-chip-name">Test generation</div>
+            <div class="ai-chip-sub">Generación automática de casos de prueba</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="ai-sidebar">
+        <div class="roadmap-title">Roadmap personal</div>
+        <div class="timeline">
+          <div class="tl-item">
+            <div class="tl-dot active"></div>
+            <div class="tl-body">
+              <div class="tl-text">MCP servers para QA</div>
+              <div class="tl-sub">En progreso · 2025</div>
+            </div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-dot active"></div>
+            <div class="tl-body">
+              <div class="tl-text">Agentes con Claude API</div>
+              <div class="tl-sub">En progreso · Q2 2025</div>
+            </div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-dot"></div>
+            <div class="tl-body">
+              <div class="tl-text">Agente de test generation</div>
+              <div class="tl-sub">Planificado · Q3 2025</div>
+            </div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-dot"></div>
+            <div class="tl-body">
+              <div class="tl-text">Modelo fine-tuned para QA</div>
+              <div class="tl-sub">Exploración · Q4 2025</div>
+            </div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-dot"></div>
+            <div class="tl-body">
+              <div class="tl-text">Multi-agent orchestration</div>
+              <div class="tl-sub">Visión · 2026</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="section" id="experience">
+    <div class="section-header-row">
+      <div class="section-label">// experiencia profesional</div>
+    </div>
+    <div class="experience-list">
+
+      <div class="exp-item current">
+        <div class="exp-meta">
+          <div class="exp-period">Dic 2022 — Presente</div>
+          <div class="exp-badge current-badge">Actual</div>
+        </div>
+        <div class="exp-body">
+          <div class="exp-role">Senior SDET (QA)</div>
+          <div class="exp-company">Indra</div>
+          <ul class="exp-bullets">
+            <li>Diseño y desarrollo de frameworks de automatización custom para banca Santander (backend, web y mobile).</li>
+            <li>Integración de ejecuciones en Sauce Labs para testing paralelo y cross-platform.</li>
+            <li>Mantenimiento y optimización de pipelines CI/CD con Jenkins y GitHub Actions.</li>
+            <li>Trabajo con flujos de desarrollo asistidos por IA incluyendo agentes MCP y subagentes.</li>
+            <li>Testing funcional, regresión, backend, carga y rendimiento de sistemas bancarios.</li>
+          </ul>
+          <div class="exp-tags">
+            <span>Selenium</span><span>Appium</span><span>WebdriverIO</span>
+            <span>JavaScript</span><span>Sauce Labs</span><span>MCP Agents</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="exp-item">
+        <div class="exp-meta">
+          <div class="exp-period">Dic 2020 — Dic 2022</div>
+        </div>
+        <div class="exp-body">
+          <div class="exp-role">SDET (QA Automation Engineer)</div>
+          <div class="exp-company">Axpe Consulting</div>
+          <ul class="exp-bullets">
+            <li>Proyectos de automatización bancaria enterprise en web y mobile.</li>
+            <li>Desarrollo y mantenimiento de suites con Selenium y Appium.</li>
+            <li>Integración de validaciones automatizadas en pipelines CI/CD.</li>
+          </ul>
+          <div class="exp-tags">
+            <span>Selenium</span><span>Appium</span><span>CI/CD</span><span>Agile</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="exp-item">
+        <div class="exp-meta">
+          <div class="exp-period">Sep 2019 — Nov 2020</div>
+        </div>
+        <div class="exp-body">
+          <div class="exp-role">SDET (QA Engineer)</div>
+          <div class="exp-company">Sopra Steria</div>
+          <ul class="exp-bullets">
+            <li>Technical owner del área de automatización mobile del proyecto.</li>
+            <li>Mantenimiento y optimización de framework custom basado en WebdriverIO.</li>
+            <li>Integración y configuración de Sauce Labs cloud. Onboarding técnico a equipos internacionales.</li>
+          </ul>
+          <div class="exp-tags">
+            <span>WebdriverIO</span><span>Sauce Labs</span><span>JavaScript</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="exp-item">
+        <div class="exp-meta">
+          <div class="exp-period">Jun 2018 — Sep 2019</div>
+        </div>
+        <div class="exp-body">
+          <div class="exp-role">Junior QA Automation Engineer</div>
+          <div class="exp-company">Indra</div>
+          <ul class="exp-bullets">
+            <li>Automatización de tests para banca web y mobile con Selenium.</li>
+            <li>Coordinación del equipo junior e implementación de nuevas funcionalidades en el framework.</li>
+          </ul>
+          <div class="exp-tags">
+            <span>Selenium</span><span>Git</span><span>SVN</span><span>Scrum</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section class="section" id="certifications">
+    <div class="section-header-row">
+      <div class="section-label">// formación & certificaciones</div>
+    </div>
+    <div class="certs-grid">
+
+      <div class="cert-card education">
+        <div class="cert-icon">🎓</div>
+        <div class="cert-body">
+          <div class="cert-name">Higher National Diploma — Desarrollo de Aplicaciones Multiplataforma</div>
+          <div class="cert-issuer">CEEP — Centro Europeo de Estudios Profesionales</div>
+          <div class="cert-year">2016 – 2018</div>
+        </div>
+      </div>
+
+      <!-- PLACEHOLDER CERTS — añade las tuyas aquí -->
+      <div class="cert-card placeholder">
+        <div class="cert-icon">📋</div>
+        <div class="cert-body">
+          <div class="cert-name">ISTQB Foundation Level</div>
+          <div class="cert-issuer">International Software Testing Qualifications Board</div>
+          <div class="cert-year">Añade fecha</div>
+        </div>
+      </div>
+
+      <div class="cert-card placeholder">
+        <div class="cert-icon">☁️</div>
+        <div class="cert-body">
+          <div class="cert-name">Certificación Cloud / DevOps</div>
+          <div class="cert-issuer">Añade emisor</div>
+          <div class="cert-year">Añade fecha</div>
+        </div>
+      </div>
+
+      <div class="cert-card add-cert">
+        <div class="cert-icon">+</div>
+        <div class="cert-body">
+          <div class="cert-name">Añade tu próxima certificación</div>
+          <div class="cert-issuer">Edita index.html → sección #certifications</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section" id="contact">
+    <div class="section-header-row">
+      <div class="section-label">// contacto</div>
+    </div>
+    <div class="contact-layout">
+      <div class="contact-left">
+        <h2 class="contact-heading">¿Hablamos?</h2>
+        <p class="contact-desc">
+          Abierto a proyectos freelance, colaboraciones técnicas o simplemente hablar sobre testing, IA y lo que se viene.
+        </p>
+        <div class="contact-links">
+          <a href="mailto:ivan.irribarria@gmail.com" class="contact-link">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            ivan.irribarria@gmail.com
+          </a>
+          <a href="https://github.com/YOUR_GITHUB_USERNAME" target="_blank" rel="noopener" class="contact-link">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+            github.com/YOUR_GITHUB_USERNAME
+          </a>
+          <a href="https://linkedin.com/in/YOUR_LINKEDIN" target="_blank" rel="noopener" class="contact-link">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            linkedin.com/in/YOUR_LINKEDIN
+          </a>
+          <a href="tel:+34639533940" class="contact-link">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.42 2 2 0 0 1 3.6 1.25h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.35a16 16 0 0 0 6 6l.86-.86a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.5 16a2 2 0 0 1 .5.92z"/></svg>
+            +34 639 53 39 40
+          </a>
+        </div>
+      </div>
+      <form class="contact-form" id="contact-form">
+        <div class="form-group">
+          <label for="name">Nombre</label>
+          <input type="text" id="name" name="name" placeholder="Tu nombre" required />
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="tu@email.com" required />
+        </div>
+        <div class="form-group">
+          <label for="message">Mensaje</label>
+          <textarea id="message" name="message" rows="4" placeholder="Cuéntame en qué puedo ayudarte…" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">
+          Enviar mensaje
+        </button>
+        <p class="form-note">
+          <!-- Conecta con Formspree, EmailJS o similar para recibir emails reales. -->
+          <!-- Instrucciones en el README.md -->
+        </p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">{ ivan.irribarria }</div>
+      <div class="footer-copy">
+        <span>Madrid, Spain</span>
+        <span class="sep">·</span>
+        <span id="footer-year"></span>
+        <span class="sep">·</span>
+        <span>Construido con HTML, CSS & GitHub Pages</span>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/YOUR_GITHUB_USERNAME" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://linkedin.com/in/YOUR_LINKEDIN" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="pages/blog.html">Blog</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/github.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
